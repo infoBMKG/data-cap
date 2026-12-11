@@ -1,6 +1,6 @@
 # Data Peringatan/Warning Terbuka BMKG (CAP)
 
-Data Peringatan Dini Cuaca (Nowcast) Terbuka BMKG telah tersedia di portal https://data.bmkg.go.id/peringatan-dini-cuaca dengan format XML Common Alerting Protocol (CAP). Berikut kode baris pemrograman PHP yang digunakan dalam mengolah data peringatan dini cuaca tersebut.
+Data Peringatan Dini Cuaca (Nowcast) Terbuka BMKG telah tersedia di portal https://www.bmkg.go.id/data/cap dengan format XML Common Alerting Protocol (CAP). Berikut kode baris pemrograman PHP yang digunakan dalam mengolah data peringatan dini cuaca tersebut.
 
 ## Mengolah Data CAP Nowcast
 
